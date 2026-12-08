@@ -4,7 +4,7 @@ Interview prep notes covering data structures and algorithms in C++, system desi
 
 ## 📌 About
 
-This repository contains C++ solutions to LeetCode problems alongside system design and database notes.
+This repository contains C++ solutions to coding interview problems alongside [System Design](System%20Design/) and [database notes](DB/).
 
 The primary goal of this repository is to:
 
@@ -15,34 +15,17 @@ The primary goal of this repository is to:
 
 ---
 
-## 🚀 Topics to be Covered
+## 🚀 Browse DSA by topic
 
-### Data Structures
-- Arrays
-- Strings
-- Linked Lists
-- Stacks
-- Queues
-- Hash Maps
-- Hash Sets
-- Heaps / Priority Queues
-- Trees
-- Binary Search Trees
-- Tries
-- Graphs
+In [DSA](DSA/), each problem is filed under a main technique used in its solution.
 
-### Algorithms
-- Binary Search
-- Sliding Window
-- Two Pointers
-- Greedy Algorithms
-- Recursion
-- Backtracking
-- Dynamic Programming
-- Graph Algorithms
-- Bit Manipulation
-- Prefix Sum
-- Union Find (DSU)
+| Area | Topics |
+| --- | --- |
+| Arrays and strings | [Arrays and hashing](DSA/Arrays/), [Binary Search](DSA/Binary%20Search/), [Prefix Sum](DSA/Prefix%20Sum/), [Sliding Window](DSA/Sliding%20Window/), [Sorting](DSA/Sorting/), [Two Pointers](DSA/Two%20Pointers/) |
+| Data structures | [Heaps](DSA/Heaps/), [Linked List](DSA/Linked%20List/), [Stack](DSA/Stack/) |
+| Graphs, trees, and grids | [Graphs](DSA/Graphs/), [Matrix](DSA/Matrix/), [Trees](DSA/Trees/) |
+| Search and optimization | [Backtracking](DSA/Backtracking/), [Dynamic Programming](DSA/Dynamic%20Programming/), [Greedy](DSA/Greedy/), [Recursion](DSA/Recursion/) |
+| Other problem-solving techniques | [Bit Manipulation](DSA/Bit%20Manipulation/), [Intervals](DSA/Intervals/), [Math](DSA/Math/) |
 
 ---
 

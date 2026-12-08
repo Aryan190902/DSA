@@ -49,7 +49,7 @@ public:
 
 > The animation is a separate file, `floyd_cycle.svg`. Keep it in the same folder as this `.md`. It loops on its own when the preview supports animated SVG (GitHub, VS Code, most browsers).
 
-![Floyd's cycle detection animation](../assets/floyd_cycle.svg)
+![Floyd's cycle detection animation](../../assets/floyd_cycle.svg)
 
 Example list: `3 → 2 → 0 → -4 → 5 → 7 → (back to 0)`.
 
